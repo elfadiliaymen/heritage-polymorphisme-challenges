@@ -1,0 +1,22 @@
+package Challenge6;
+
+public class Camion extends Vehicule {
+    private double reservoir;
+    private double conso;
+
+    public Camion(String marque, String modele, double reservoir, double conso) {
+        super(marque, modele);
+        this.reservoir = reservoir;
+        this.conso = conso;
+    }
+
+    @Override
+    public void demarrer() {
+        System.out.println("Le camion " + marque + " " + modele + " démarre.");
+    }
+
+    @Override
+    public double calculerAutonomie() {
+        return (reservoir / conso) * 100;
+    }
+}
